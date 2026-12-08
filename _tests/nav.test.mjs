@@ -30,18 +30,20 @@ test('main.js initializes even if DOMContentLoaded already fired', () => {
   assert.match(js, /nav-open/);
 });
 
-test('desktop hover/focus-within dropdown rules are scoped to min-width 901px', () => {
+test('desktop hover/focus-within dropdown rules are scoped to min-width 900.02px and hover: hover', () => {
   const css = fs.readFileSync(new URL('assets/css/main.css', ROOT), 'utf8');
-  // Ensure every :hover/:focus-within .dropdown or .mega-menu rule is inside @media (min-width: 901px)
-  const hoverRe = /\.has-dropdown:(hover|focus-within)\s+\.(dropdown|mega-menu)/g;
+  assert.doesNotMatch(css, /@media\s*\(min-width:\s*901px\)/, 'avoid 900px-901px fractional breakpoint gap');
+  // Ensure every :hover/:focus-within .dropdown or .mega-menu rule (descendant or direct-child)
+  // is inside @media (min-width: 900.02px) and (hover: hover)
+  const hoverRe = /\.has-dropdown:(?:hover|focus-within)\s*(?:>\s*)?\.(dropdown|mega-menu)/g;
   let m;
   while ((m = hoverRe.exec(css)) !== null) {
     const before = css.slice(0, m.index);
-    const lastMin = before.lastIndexOf('@media (min-width: 901px)');
-    assert.ok(lastMin !== -1, `Rule ${m[0]} must be inside @media (min-width: 901px)`);
+    const lastMin = before.lastIndexOf('@media (min-width: 900.02px) and (hover: hover)');
+    assert.ok(lastMin !== -1, `Rule ${m[0]} must be inside @media (min-width: 900.02px) and (hover: hover)`);
     const between = before.slice(lastMin);
     const openBraces = (between.match(/\{/g) || []).length;
     const closeBraces = (between.match(/\}/g) || []).length;
-    assert.ok(openBraces > closeBraces, `Rule ${m[0]} must be inside @media (min-width: 901px) block`);
+    assert.ok(openBraces > closeBraces, `Rule ${m[0]} must be inside @media (min-width: 900.02px) and (hover: hover) block`);
   }
 });
