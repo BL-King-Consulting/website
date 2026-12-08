@@ -16,7 +16,7 @@ layout: default
         <a href="{{ cta_url }}" class="btn btn-pill btn-purple"{% if cta_is_external %} target="_blank" rel="noopener"{% endif %}>{{ page.cta_text | default: "Contact Us Today" }}</a>
         {% endunless %}
       </div>
-      {% if page.hero_image %}
+      {% if page.hero_image and page.hero_image != '' %}
       <div class="hero-image">
         <img src="{{ page.hero_image }}" alt="{{ page.hero_image_alt | default: '' }}" loading="eager">
       </div>

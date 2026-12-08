@@ -9,7 +9,7 @@ og_image: /assets/images/wp-content/uploads/2022/07/Business-Person-Being-Shown-
 faqs: null
 hero_description: Terms and Conditions governing your use of https://www.blking.net
   and SMS/text messaging communications with BL King Consulting LLC.
-hero_image: ''
+hero_image: null
 hero_image_alt: ''
 ---
 **Effective Date:** December 8, 2026
@@ -18,12 +18,12 @@ Welcome to **BL King Consulting LLC** ("BL King Consulting," "we," "us," or "our
 
 ## SMS / Text Messaging Terms & Conditions
 
-When you provide your phone number and opt in to receive SMS/text messages from **BL King Consulting LLC**, you agree to the following messaging terms:
+When you provide your phone number and opt in to receive SMS/text messages from **BL King Consulting LLC** (such as by checking the SMS consent box on our [Contact Form](/contact/)), you agree to the following messaging terms:
 
 - **Program Description & Message Types:** BL King Consulting LLC sends SMS messages related to **appointment reminders, consulting follow-ups, and service updates** (including scheduling confirmations, support communications, and responses to your inquiries).
 - **Message Frequency:** Message frequency varies.
 - **Cost & Carrier Rates:** Message and data rates may apply. Check with your mobile carrier for details about your text and data plan.
-- **Opt-Out Instructions:** You can cancel the SMS service at any time. Reply **STOP** to opt out of future text messages from us. After you send **STOP**, we will send one final SMS message to confirm that you have been unsubscribed, and you will no longer receive SMS messages from us. If you wish to opt back in, you may sign up again through our website or contact us directly.
+- **Opt-Out Instructions:** You can cancel the SMS service at any time. Reply **STOP** to opt out of future text messages from us. After you send **STOP**, we will send one final SMS message to confirm that you have been unsubscribed, and you will no longer receive SMS messages from us. If you wish to opt back in, you may re-enroll by checking the SMS consent box on our [Contact Form](/contact/) or by contacting us directly.
 - **Help & Support:** Reply **HELP** for help, or contact our support team directly:
   - **Email:** [info@blking.net](mailto:info@blking.net)
   - **Phone:** [978-688-1739](tel:9786881739)
