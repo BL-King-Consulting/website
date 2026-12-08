@@ -8,16 +8,16 @@ seo_description: This page informs you of our policies regarding the collection,
   associated with that data.
 og_image: /assets/images/wp-content/uploads/2022/07/Business-Person-Being-Shown-Mortgage-Paperwork.jpg
 faqs: null
-hero_description: BL KING CONSULTING (“us”, “we”, or “our”) operates the https://blking.com
+hero_description: BL King Consulting LLC (“us”, “we”, or “our”) operates the https://www.blking.net
   website (the “Service”).
 hero_image: ''
 hero_image_alt: ''
 ---
 ## Information Collection And Use
 
-Privacy Policy Effective Date: April 25, 2024
+Privacy Policy Effective Date: April 25, 2024 | Last Updated: December 8, 2026
 
-This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service and the choices you have associated with that data. Our Privacy Policy for BL KING CONSULTING is managed through Free Privacy Policy Website. We use your data to provide and improve the Service. By using the Service, you agree to the collection and use of information in accordance with this policy. Unless otherwise defined in this Privacy Policy, terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, accessible from https://blking.com.
+This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service and the choices you have associated with that data. We use your data to provide and improve the Service. By using the Service, you agree to the collection and use of information in accordance with this policy. Unless otherwise defined in this Privacy Policy, terms used in this Privacy Policy have the same meanings as in our [Terms & Conditions](/terms/), accessible at https://www.blking.net/terms/.
 
 We collect several different types of information for various purposes to provide and improve our Service to you.
 
@@ -114,6 +114,16 @@ We have no control over and assume no responsibility for the content, privacy po
 We do not knowingly collect personally identifiable information from anyone under the age of 18. If you are a parent or guardian and you are aware that your Children has provided us with Personal Data, please contact us. If we become aware that we have collected Personal Data from children without verification of parental consent, we take steps to remove that information from our servers.
 
 **Changes To This Privacy Policy** We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page. We will let you know via email and/or a prominent notice on our Service, prior to the change becoming effective and update the “effective date” at the top of this Privacy Policy. You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.
+
+## SMS & Text Messaging Privacy
+
+If you opt in to receive SMS or text messages from BL King Consulting LLC (such as appointment reminders, consulting follow-ups, and service updates), we respect your privacy and handle your mobile information as follows:
+
+- **No Sharing for Marketing or Promotional Purposes:** **SMS consent and phone numbers will not be shared with third parties or affiliates for marketing or promotional purposes.** All categories of information sharing described elsewhere in this Privacy Policy exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties, except as strictly necessary with service providers or subcontractors performing support services on our behalf (such as customer support or message delivery) who are bound by confidentiality obligations.
+- **Opt-Out (`STOP`):** You may opt out of receiving SMS messages from us at any time by replying **STOP** to any text message you receive from us. After you send **STOP**, we will send one confirmation message and you will no longer receive SMS messages from us.
+- **Help (`HELP`):** For assistance with our SMS messaging program, reply **HELP** to any text message, email us at [info@blking.net](mailto:info@blking.net), or call [978-688-1739](tel:9786881739).
+- **Message Frequency & Rates:** Message frequency varies. Message and data rates may apply.
+- **SMS Terms:** For full SMS messaging terms, please see our [Terms & Conditions](/terms/).
 
 ## Data Retention
 
