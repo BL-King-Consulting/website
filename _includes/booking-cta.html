@@ -1,0 +1,14 @@
+{% comment %}
+  Reusable Booking Funnel CTA (INIT-0020) wired to canonical site.booking_url
+  with src/utm_* pass-through via /assets/js/calculator-funnel.js.
+{% endcomment %}
+<section class="w2-cta-band">
+  <h2>{{ include.heading | default: "Ready to Talk Through Your Scope?" }}</h2>
+  <p>{{ include.body | default: "Book a consultation with our team. We review your contract clauses, walk through the Shared Responsibility Matrix, and give you a straight answer on timeline and scope." }}</p>
+  <div class="w2-cta-actions">
+    <a href="{{ site.booking_url }}" class="btn btn-pill btn-purple" target="_blank" rel="noopener" data-booking-link data-booking-src="{{ include.source_tag | default: page.slug | default: 'site_cta' }}">{{ include.primary_label | default: "Book a Consultation" }}</a>
+    <a href="/exposure-check/" class="btn btn-pill btn-outline">Take the CMMC Exposure Check</a>
+    <a href="/contact/" class="btn btn-pill btn-outline">Send Us a Message</a>
+  </div>
+</section>
+<script src="/assets/js/calculator-funnel.js" defer></script>

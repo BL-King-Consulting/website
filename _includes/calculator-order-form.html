@@ -1,0 +1,106 @@
+{% comment %}
+  Reusable CMMC Cost Calculator + Quote/Order Form (INIT-0006) with Booking CTA (INIT-0020).
+  Parameters (all optional):
+    id_prefix: unique prefix for form field IDs (default: "calc")
+    heading: section heading (default: "Configure Your Estimate and Request a Formal Quote")
+    default_compliance: "cui" | "itar"
+    default_platform: "microsoft" | "google"
+    default_tier: "1-7" | "8-15" | "16-25"
+    default_package: "PP" | "EC" | "MA"
+    source_tag: analytics/src tag for this embed
+{% endcomment %}
+{% assign calc_prefix = include.id_prefix | default: "calc" %}
+{% assign calc_src = include.source_tag | default: page.slug | default: "calculator" %}
+{% if site.cmmc_calculator_src and site.cmmc_calculator_src != "" %}
+<section class="calc-order-section" data-calc-order-section data-calc-src="{{ calc_src }}">
+  <blkc-calculator
+    id="{{ calc_prefix }}-widget"
+    {% if include.default_compliance %}default-compliance="{{ include.default_compliance }}"{% endif %}
+    {% if include.default_platform %}default-platform="{{ include.default_platform }}"{% endif %}
+    {% if include.default_tier %}default-tier="{{ include.default_tier }}"{% endif %}
+    {% if include.default_package %}default-package="{{ include.default_package }}"{% endif %}
+  ></blkc-calculator>
+  <script src="{{ site.cmmc_calculator_src }}" charset="utf-8" defer></script>
+
+  <div class="calc-order-panel" id="{{ calc_prefix }}-order-panel">
+    <h3>{{ include.heading | default: "Request a Formal Quote for This Configuration" }}</h3>
+    <p>Send your selected configuration to our team and we will follow up within one business day with a written proposal, scope breakdown, and Shared Responsibility Matrix.</p>
+
+    <div class="calc-summary-banner" aria-live="polite">
+      <strong>Selected configuration:</strong>
+      <span data-calc-summary-text>Configure options above to attach your estimate automatically.</span>
+    </div>
+
+    <div class="gform-wrapper">
+      <p class="required-note">"*" indicates required fields</p>
+      <form action="https://formsubmit.co/{{ site.company_email }}" method="POST" data-calc-order-form>
+        <input type="hidden" name="_subject" value="CMMC Cost Calculator Quote Request ({{ calc_src }})">
+        <input type="hidden" name="_next" value="{{ site.url }}/thank-you/">
+        <input type="hidden" name="_autoresponse" value="Thanks for requesting a CMMC quote from BL King Consulting. We received your calculator configuration and will follow up within one business day. If your matter is urgent, call us at {{ site.company_phone }}.">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="_honey" class="honeypot-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <input type="hidden" name="Source Page" value="{{ page.url }}">
+        <input type="hidden" name="Campaign Src" value="{{ calc_src }}">
+        <input type="hidden" name="UTM Source" value="">
+        <input type="hidden" name="UTM Medium" value="">
+        <input type="hidden" name="UTM Campaign" value="">
+        <input type="hidden" name="UTM Term" value="">
+        <input type="hidden" name="UTM Content" value="">
+        <input type="hidden" name="Calculator Summary" value="">
+        <input type="hidden" name="Compliance Track" value="">
+        <input type="hidden" name="Platform" value="">
+        <input type="hidden" name="Volume Tier" value="">
+        <input type="hidden" name="Service Package" value="">
+        <input type="hidden" name="Contract Term" value="">
+        <input type="hidden" name="Payment Cadence" value="">
+        <input type="hidden" name="Endpoint Count" value="">
+        <input type="hidden" name="Estimated Total" value="">
+        <input type="hidden" name="Estimated Per Endpoint" value="">
+
+        <div class="field-row">
+          <div>
+            <label for="{{ calc_prefix }}_name">Full Name*</label>
+            <input type="text" id="{{ calc_prefix }}_name" name="Full Name" required autocomplete="name">
+          </div>
+          <div>
+            <label for="{{ calc_prefix }}_company">Company*</label>
+            <input type="text" id="{{ calc_prefix }}_company" name="Company" required autocomplete="organization">
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div>
+            <label for="{{ calc_prefix }}_email">Work Email*</label>
+            <input type="email" id="{{ calc_prefix }}_email" name="Email" required autocomplete="email">
+          </div>
+          <div>
+            <label for="{{ calc_prefix }}_phone">Phone (optional)</label>
+            <input type="tel" id="{{ calc_prefix }}_phone" name="Phone" autocomplete="tel">
+          </div>
+        </div>
+
+        <div>
+          <label for="{{ calc_prefix }}_notes">Contract Timeline or Notes (optional)</label>
+          <textarea id="{{ calc_prefix }}_notes" name="Notes" rows="3" placeholder="Tell us about your solicitation timeline, prime contractor flow-down, or questions."></textarea>
+        </div>
+
+        <div class="sms-consent-row">
+          <input type="checkbox" id="{{ calc_prefix }}_sms_consent" name="SMS Consent" value="Yes, I agree to receive SMS/text messages from BL King Consulting LLC">
+          <label for="{{ calc_prefix }}_sms_consent">
+            (Optional) I agree to receive SMS/text messages from BL King Consulting LLC (such as appointment reminders, consulting follow-ups, and service updates) at the phone number provided. Message frequency varies. Message and data rates may apply. Reply <strong>STOP</strong> to opt out or <strong>HELP</strong> for help. View our <a href="/terms/">Terms &amp; Conditions</a> and <a href="/privacy-policy/">Privacy Policy</a>.
+          </label>
+        </div>
+
+        <div class="calc-order-actions">
+          <button type="submit" class="btn btn-pill btn-purple">Request Formal Quote</button>
+          <a href="{{ site.booking_url }}" class="btn btn-pill btn-outline" target="_blank" rel="noopener" data-booking-link data-booking-src="{{ calc_src }}_calculator">Book a Consultation Instead</a>
+        </div>
+      </form>
+    </div>
+
+    <p class="calc-order-note">All pricing calculations run in your browser. Nothing is sent until you submit this form. See our <a href="/privacy-policy/">Privacy Policy</a>.</p>
+  </div>
+</section>
+<script src="/assets/js/calculator-funnel.js" defer></script>
+{% endif %}

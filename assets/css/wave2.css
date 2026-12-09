@@ -1,0 +1,155 @@
+/* Scoped styles for Wave 2 pages (/compare/*, /services/, /catalog/) and
+   the CMMC Cost Calculator order/quote funnel. Uses main.css custom properties. */
+
+.w2-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 1.5rem;
+  margin: 1.75rem 0 2.25rem;
+}
+
+.w2-card {
+  border: 1px solid #d6dbe1;
+  border-radius: 10px;
+  padding: 1.5rem;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.w2-card--tinted {
+  background: #f8fafc;
+}
+
+.w2-card h3 {
+  margin-top: 0;
+  margin-bottom: 0.65rem;
+  color: var(--navy, #16183d);
+}
+
+.w2-card p {
+  margin-top: 0;
+}
+
+.w2-card ul {
+  margin: 0.75rem 0 1.25rem;
+  padding-left: 1.25rem;
+}
+
+.w2-card-actions {
+  margin-top: auto;
+  padding-top: 0.75rem;
+}
+
+.w2-table-wrap {
+  overflow-x: auto;
+  margin: 1.5rem 0 2rem;
+}
+
+.w2-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  background: #ffffff;
+}
+
+.w2-table th,
+.w2-table td {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #d6dbe1;
+  vertical-align: top;
+}
+
+.w2-table th {
+  background: #f1f5f9;
+  color: var(--navy, #16183d);
+  font-weight: 600;
+}
+
+.w2-callout {
+  border-left: 4px solid var(--purple, #55117f);
+  background: #f8fafc;
+  padding: 1.1rem 1.35rem;
+  margin: 1.5rem 0;
+  border-radius: 0 8px 8px 0;
+}
+
+.w2-cta-band {
+  margin: 2.25rem 0;
+  padding: 1.75rem;
+  border: 1px solid #d6dbe1;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.w2-cta-band h2,
+.w2-cta-band h3 {
+  margin-top: 0;
+  color: var(--navy, #16183d);
+}
+
+.w2-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 1.15rem;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--purple, #55117f);
+  border: 2px solid var(--purple, #55117f);
+}
+
+.btn-outline:hover {
+  background: var(--purple, #55117f);
+  color: #ffffff;
+}
+
+.calc-order-section {
+  margin: 2rem 0 2.5rem;
+}
+
+.calc-order-panel {
+  margin-top: 1.5rem;
+  padding: 1.75rem;
+  border: 1px solid #d6dbe1;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.calc-order-panel h3 {
+  margin-top: 0;
+  color: var(--navy, #16183d);
+}
+
+.calc-summary-banner {
+  padding: 0.85rem 1rem;
+  margin: 0.75rem 0 1.25rem;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  color: var(--navy, #16183d);
+}
+
+.calc-summary-banner strong {
+  color: var(--purple, #55117f);
+}
+
+.calc-order-note {
+  font-size: 0.88rem;
+  color: var(--gray-700, #475569);
+  margin-top: 0.75rem;
+}
+
+.calc-order-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
