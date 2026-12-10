@@ -2,6 +2,7 @@
 layout: page
 title: CMMC Compliance Services
 slug: cmmc
+extra_css: /assets/css/wave2.css
 seo_title: CMMC Compliance Services | BL King Consulting
 seo_description: Does your business need help with CMMC compliance? BL King Consulting
   can take you to Level 2 or Level 3 without breaking the bank.
@@ -107,8 +108,7 @@ redirect_from:
 ---
 {% if site.cmmc_calculator_src and site.cmmc_calculator_src != "" %}
 <h2 id="cmmc-cost-estimator">CMMC Cost Estimator</h2>
-<blkc-calculator></blkc-calculator>
-<script src="{{ site.cmmc_calculator_src }}" charset="utf-8" defer></script>
+{% include calculator-order-form.html id_prefix="cmmc_calc" source_tag="compliance_cmmc" heading="Request a Formal Quote for This Estimate" %}
 {% endif %}
 
 ## Stay Compliant With Our CMMC Consulting Services
