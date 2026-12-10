@@ -1,4 +1,4 @@
-document.addEventListener('DOMContentLoaded', function () {
+function initNav() {
   var toggle = document.querySelector('.mobile-nav-toggle');
   var nav = document.querySelector('.main-nav');
   if (toggle && nav) {
@@ -31,4 +31,10 @@ document.addEventListener('DOMContentLoaded', function () {
       toggle.focus();
     }
   });
-});
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initNav);
+} else {
+  initNav();
+}
