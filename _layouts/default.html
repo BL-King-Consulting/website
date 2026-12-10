@@ -26,9 +26,10 @@
   gtag('js',new Date());gtag('config','{{ site.google_tag_id }}');</script>
   {% endif %}
 
-  <!-- Umami (self-hosted). data-domains keeps previews and local builds out of the stats. -->
+  <!-- Umami (self-hosted). data-domains keeps previews and local builds out of the stats.
+       Use async (not defer) so an unreachable/slow analytics host never blocks DOMContentLoaded or main.js. -->
   {% if site.umami_website_id %}
-  <script defer src="{{ site.umami_script_url }}" data-website-id="{{ site.umami_website_id }}" data-domains="www.blking.net"></script>
+  <script async src="{{ site.umami_script_url }}" data-website-id="{{ site.umami_website_id }}" data-domains="www.blking.net"></script>
   {% endif %}
 
 </head>
@@ -45,7 +46,7 @@
   </main>
   {% include footer.html %}
   {% include floating-contact.html %}
-  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/main.js"></script>
   <script src="/assets/js/calculator-funnel.js" defer></script>
 </body>
 </html>
