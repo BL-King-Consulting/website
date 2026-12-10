@@ -153,3 +153,44 @@
   gap: 1rem;
   margin-top: 1rem;
 }
+
+.calc-order-actions button[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.calc-order-status {
+  padding: 0.7rem 1rem;
+  margin: 0 0 1rem;
+  border-radius: 8px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1e3a8a;
+  font-size: 0.9rem;
+}
+
+.calc-order-status[data-state="error"] {
+  background: #fef2f2;
+  border-color: #fecaca;
+  color: #991b1b;
+}
+
+.calc-order-fallback {
+  padding: 1rem 1.25rem;
+  margin: 0 0 1.25rem;
+  border-radius: 8px;
+  background: #fffbeb;
+  border: 1px solid #fcd34d;
+  color: #78350f;
+}
+
+.calc-order-fallback p {
+  margin: 0 0 0.75rem;
+  font-size: 0.92rem;
+}
+
+.calc-order-fallback-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}

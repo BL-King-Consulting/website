@@ -12,7 +12,7 @@
 {% assign calc_prefix = include.id_prefix | default: "calc" %}
 {% assign calc_src = include.source_tag | default: page.slug | default: "calculator" %}
 {% if site.cmmc_calculator_src and site.cmmc_calculator_src != "" %}
-<section class="calc-order-section" data-calc-order-section data-calc-src="{{ calc_src }}">
+<section class="calc-order-section" data-calc-order-section data-calc-src="{{ calc_src }}" data-company-email="{{ site.company_email }}" data-company-phone="{{ site.company_phone }}">
   <blkc-calculator
     id="{{ calc_prefix }}-widget"
     {% if include.default_compliance %}default-compliance="{{ include.default_compliance }}"{% endif %}
@@ -28,18 +28,32 @@
 
     <div class="calc-summary-banner" aria-live="polite">
       <strong>Selected configuration:</strong>
-      <span data-calc-summary-text>Configure options above to attach your estimate automatically.</span>
+      <span data-calc-summary-text>Loading calculator configuration...</span>
+    </div>
+
+    <div class="calc-order-status" role="status" aria-live="polite" data-calc-status>
+      Waiting for the CMMC Cost Calculator to finish loading before enabling quote submission.
+    </div>
+
+    <div class="calc-order-fallback" role="alert" data-calc-fallback hidden>
+      <p data-calc-fallback-message>We could not complete your quote submission automatically. Your entered details have been kept below.</p>
+      <div class="calc-order-fallback-actions">
+        <button type="button" class="btn btn-pill btn-purple" data-calc-retry>Retry Submission</button>
+        <a href="mailto:{{ site.company_email }}?subject=CMMC%20Cost%20Calculator%20Quote%20Request" class="btn btn-pill btn-outline" data-calc-mailto>Email Quote Directly</a>
+        <a href="tel:{{ site.company_phone | remove: '-' | remove: ' ' }}" class="btn btn-pill btn-outline">Call {{ site.company_phone }}</a>
+      </div>
     </div>
 
     <div class="gform-wrapper">
       <p class="required-note">"*" indicates required fields</p>
-      <form action="https://formsubmit.co/{{ site.company_email }}" method="POST" data-calc-order-form>
+      <form action="https://formsubmit.co/{{ site.company_email }}" method="POST" data-calc-order-form data-form-id="{{ calc_prefix }}">
         <input type="hidden" name="_subject" value="CMMC Cost Calculator Quote Request ({{ calc_src }})">
         <input type="hidden" name="_next" value="{{ site.url }}/thank-you/">
         <input type="hidden" name="_autoresponse" value="Thanks for requesting a CMMC quote from BL King Consulting. We received your calculator configuration and will follow up within one business day. If your matter is urgent, call us at {{ site.company_phone }}.">
-        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_captcha" value="true">
         <input type="text" name="_honey" class="honeypot-field" tabindex="-1" autocomplete="off" aria-hidden="true">
 
+        <input type="hidden" name="Submission ID" value="">
         <input type="hidden" name="Source Page" value="{{ page.url }}">
         <input type="hidden" name="Campaign Src" value="{{ calc_src }}">
         <input type="hidden" name="UTM Source" value="">
@@ -93,13 +107,13 @@
         </div>
 
         <div class="calc-order-actions">
-          <button type="submit" class="btn btn-pill btn-purple">Request Formal Quote</button>
+          <button type="submit" class="btn btn-pill btn-purple" data-calc-submit data-default-label="Request Formal Quote" disabled aria-disabled="true">Request Formal Quote</button>
           <a href="{{ site.booking_url }}" class="btn btn-pill btn-outline" target="_blank" rel="noopener" data-booking-link data-booking-src="{{ calc_src }}_calculator">Book a Consultation Instead</a>
         </div>
       </form>
     </div>
 
-    <p class="calc-order-note">All pricing calculations run in your browser. Nothing is sent until you submit this form. See our <a href="/privacy-policy/">Privacy Policy</a>.</p>
+    <p class="calc-order-note">All pricing calculations run in your browser. Nothing is sent until you submit this form. Prefer direct contact? Call <a href="tel:{{ site.company_phone | remove: '-' | remove: ' ' }}">{{ site.company_phone }}</a> or email <a href="mailto:{{ site.company_email }}">{{ site.company_email }}</a>. See our <a href="/privacy-policy/">Privacy Policy</a>.</p>
   </div>
 </section>
 <script src="/assets/js/calculator-funnel.js" defer></script>
