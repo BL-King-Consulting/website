@@ -13,7 +13,9 @@ layout: default
         {% assign cta_url = page.cta_url | default: "/contact/" %}
         {% assign cta_is_external = false %}
         {% if cta_url contains "://" %}{% assign cta_is_external = true %}{% endif %}
-        <a href="{{ cta_url }}" class="btn btn-pill btn-purple"{% if cta_is_external %} target="_blank" rel="noopener"{% endif %}>{{ page.cta_text | default: "Contact Us Today" }}</a>
+        {% assign cta_is_booking = false %}
+        {% if cta_url == site.booking_url or cta_url contains "leadconnectorhq.com/widget/bookings" or page.cta_is_booking %}{% assign cta_is_booking = true %}{% endif %}
+        <a href="{{ cta_url }}" class="btn btn-pill btn-purple"{% if cta_is_external %} target="_blank" rel="noopener"{% endif %}{% if cta_is_booking %} data-booking-link data-booking-src="{{ page.slug | default: 'page' }}_hero"{% endif %}>{{ page.cta_text | default: "Contact Us Today" }}</a>
         {% endunless %}
       </div>
       {% if page.hero_image and page.hero_image != '' %}

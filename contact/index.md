@@ -23,9 +23,10 @@ hide_cta: true
   <div class="contact-option-booking">
     <h2>Prefer to Book Directly?</h2>
     <p>Schedule a free discovery call or consultation at a time that works for you.</p>
-    <a href="https://api.leadconnectorhq.com/widget/bookings/prospect-call-9755" class="btn btn-pill btn-purple" target="_blank" rel="noopener">Book a Consultation</a>
+    <a href="{{ site.booking_url }}" class="btn btn-pill btn-purple" target="_blank" rel="noopener" data-booking-link data-booking-src="contact_page">Book a Consultation</a>
   </div>
 </div>
+<script src="/assets/js/calculator-funnel.js" defer></script>
 
 <div class="contact-cards">
   <div class="contact-card"><span class="contact-card-icon">&#128205;</span><h3>Find Us</h3><p><a href="https://maps.app.goo.gl/Yazw5uHBZxdVtoF68">733 Turnpike St #246</a></p></div>

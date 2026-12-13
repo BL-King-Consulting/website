@@ -4,9 +4,12 @@ url: "https://www.blking.net"
 baseurl: ""
 
 # CMMC cost calculator widget (BL-King-Consulting/cmmc-calculator), served from
-# Cloudflare at assets.blking.net. Shown on /compliance/cmmc/.
+# Cloudflare at assets.blking.net. Shown on /compliance/cmmc/ and Wave 2 pages.
 # Empty = the section is not rendered.
 cmmc_calculator_src: "https://assets.blking.net/cloudflare-pkg/dist/blkc-calculator.js"
+
+# Canonical booking calendar URL (GoHighLevel prospect call calendar; migrated from Acuity in PR #14).
+booking_url: "https://api.leadconnectorhq.com/widget/bookings/prospect-call-9755"
 
 # Default blog byline for BlogPosting schema (a post can override with `author:`).
 # Empty = the company is listed as author.
