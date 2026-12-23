@@ -4,11 +4,11 @@ title: About BL King Consulting
 slug: about
 seo_title: About Us | BL King Consulting
 seo_description: Meet the veteran-led cybersecurity, compliance, and IT team at BL King Consulting. Serving commercial businesses and Department of Defense contractors since 2014.
-og_image: /assets/images/about/2026-06/blkc-team-group-june-2026.jpg
+og_image: /assets/images/about/2026-06/blkc-team-collaboration-june-2026.jpg
 faqs: null
 hero_description: A veteran-led team of cybersecurity engineers, compliance specialists, and IT problem-solvers built to take the technology burden off your shoulders.
-hero_image: /assets/images/about/2026-06/blkc-team-group-june-2026.jpg
-hero_image_alt: The BL King Consulting team gathered outdoors during our June 2026 offsite
+hero_image: /assets/images/about/2026-06/blkc-team-collaboration-june-2026.jpg
+hero_image_alt: BL King Consulting team members collaborating around a conference table during our June 2026 offsite
 cta_text: Meet With Our Team
 redirect_from:
 - /voyage-to-1000/
@@ -24,16 +24,16 @@ In November 2024, we put our own house through the same rigor we build for our c
 
 <div class="about-photo-grid">
   <figure class="about-photo-card">
-    <img src="/assets/images/about/2026-06/blkc-team-offsite-strategy-june-2026.jpg" alt="BL King Consulting team members seated around a conference table at our June 2026 offsite with remote teammates joining on screen" loading="lazy">
-    <figcaption>Our June 2026 team offsite, bringing our in-person and remote specialists around the same table to align on client delivery.</figcaption>
+    <img src="/assets/images/about/2026-06/blkc-team-barn-discussion-june-2026.jpg" alt="BL King Consulting team members in discussion during our June 2026 team offsite" loading="lazy">
+    <figcaption>Candid strategy conversations at our June 2026 team offsite, aligning engineering and operations around client outcomes.</figcaption>
   </figure>
   <figure class="about-photo-card">
-    <img src="/assets/images/about/2026-06/blkc-team-collaboration-june-2026.jpg" alt="BL King Consulting team members collaborating around a conference table" loading="lazy">
-    <figcaption>Cross-functional collaboration across engineering, security operations, and client service.</figcaption>
+    <img src="/assets/images/about/2026-06/blkc-team-strategy-june-2026.jpg" alt="BL King Consulting team member explaining a workflow during the June 2026 offsite" loading="lazy">
+    <figcaption>Working through real-world security and delivery challenges together so every client gets the full bench.</figcaption>
   </figure>
   <figure class="about-photo-card">
-    <img src="/assets/images/about/2026-06/blkc-team-celebration-june-2026.jpg" alt="The BL King Consulting team celebrating together outdoors at our June 2026 offsite" loading="lazy">
-    <figcaption>The people behind the mission: one connected crew invested in keeping your business secure and moving forward.</figcaption>
+    <img src="/assets/images/about/2026-06/blkc-team-planning-june-2026.jpg" alt="BL King Consulting team member smiling at a laptop during our June 2026 planning session" loading="lazy">
+    <figcaption>Clear communication, mutual trust, and people who genuinely enjoy solving hard problems for your business.</figcaption>
   </figure>
   <figure class="about-photo-card">
     <img src="/assets/images/about/2026-06/blkc-crest-detail-june-2026.jpg" alt="Close-up of the embroidered BL King Consulting crest on a team polo" loading="lazy">
@@ -42,6 +42,8 @@ In November 2024, we put our own house through the same rigor we build for our c
 </div>
 
 ## How Our Team Works
+
+We don’t leave client delivery to chance or heroics. Our team runs on the Entrepreneurial Operating System (EOS)—combining weekly Level 10 alignment, defined quarterly Rocks, transparent scorecards, and regular team offsites focused on communication and trust. That operating rhythm keeps every role accountable so nothing slips through the cracks for your business.
 
 Every member of BL King Consulting shares four operating principles that guide how we advise, engineer, and support your organization:
 
